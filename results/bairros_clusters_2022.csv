@@ -1,0 +1,167 @@
+nome,cluster,cisps,origem
+Abolição,1,24,delegacia
+Acari,2,39,delegacia
+Alto da Boa Vista,0,19,delegacia
+Anchieta,2,31,delegacia
+Andaraí,0,20,delegacia
+Anil,1,32,delegacia
+Argentino,2,,vizinho mais próximo
+Bancários,0,37,delegacia
+Bangu,1,34,delegacia
+Barra Olímpica,0,,vizinho mais próximo
+Barra da Tijuca,0,16,delegacia
+Barra de Guaratiba,0,42,delegacia
+Barros Filho,2,39,delegacia
+Benfica,2,21,delegacia
+Bento Ribeiro,1,30,delegacia
+Bonsucesso,2,21,delegacia
+Botafogo,0,10,delegacia
+Brás de Pina,2,"22, 38",delegacia
+Cachambi,1,23,delegacia
+Cacuia,0,37,delegacia
+Caju,1,17,delegacia
+Camorim,0,42,delegacia
+Campinho,1,30,delegacia
+Campo Grande,0,35,delegacia
+Campo dos Afonsos,1,33,delegacia
+Cascadura,2,29,delegacia
+Catete,0,9,delegacia
+Catumbi,2,6,delegacia
+Cavalcanti,2,29,delegacia
+Centro,3,"1, 4, 5, 6",delegacia
+Cidade Nova,2,6,delegacia
+Cidade Universitária,0,37,delegacia
+Cidade de Deus,1,32,delegacia
+Cocotá,0,37,delegacia
+Coelho Neto,2,40,delegacia
+Colégio,2,"27, 40",delegacia
+Complexo do Alemão,2,,vizinho mais próximo
+Copacabana,0,"12, 13",delegacia
+Cordovil,1,38,delegacia
+Cosme Velho,0,9,delegacia
+Cosmos,0,35,delegacia
+Costa Barros,2,39,delegacia
+Curicica,1,32,delegacia
+Del Castilho,2,44,delegacia
+Deodoro,1,33,delegacia
+Encantado,1,24,delegacia
+Engenheiro Leal,2,29,delegacia
+Engenho Novo,1,25,delegacia
+Engenho da Rainha,2,44,delegacia
+Engenho de Dentro,1,"24, 26",delegacia
+Estácio,2,6,delegacia
+Flamengo,0,9,delegacia
+Freguesia (Ilha),0,37,delegacia
+Freguesia (Jacarepaguá),0,41,delegacia
+Galeão,0,37,delegacia
+Gamboa,3,4,delegacia
+Gardênia Azul,1,32,delegacia
+Gericinó,1,34,delegacia
+Glória,0,9,delegacia
+Grajaú,0,20,delegacia
+Grumari,0,42,delegacia
+Guadalupe,2,31,delegacia
+Guaratiba,0,43,delegacia
+Gávea,0,15,delegacia
+Higienópolis,2,21,delegacia
+Honório Gurgel,2,40,delegacia
+Humaitá,0,10,delegacia
+Ilha de Guaratiba,0,,vizinho mais próximo
+Imperial de São Cristóvão,1,17,delegacia
+Inhaúma,2,44,delegacia
+Inhoaíba,0,35,delegacia
+Ipanema,0,14,delegacia
+Irajá,2,27,delegacia
+Itanhangá,0,16,delegacia
+Jabour,1,,vizinho mais próximo
+Jacarepaguá,1,32,delegacia
+Jacarezinho,1,25,delegacia
+Jacaré,1,25,delegacia
+Jardim América,1,38,delegacia
+Jardim Botânico,0,15,delegacia
+Jardim Carioca,0,37,delegacia
+Jardim Guanabara,0,37,delegacia
+Jardim Sulacap,1,33,delegacia
+Joá,0,16,delegacia
+Lagoa,0,15,delegacia
+Lapa,3,5,delegacia
+Laranjeiras,0,9,delegacia
+Leblon,0,14,delegacia
+Leme,0,12,delegacia
+Lins de Vasconcelos,1,26,delegacia
+Madureira,2,29,delegacia
+Magalhães Bastos,1,33,delegacia
+Mangueira,1,17,delegacia
+Manguinhos,2,21,delegacia
+Maracanã,1,18,delegacia
+Marechal Hermes,1,30,delegacia
+Maria da Graça,2,44,delegacia
+Maré,2,21,delegacia
+Moneró,0,37,delegacia
+Méier,1,23,delegacia
+Olaria,2,22,delegacia
+Osvaldo Cruz,2,"29, 30",delegacia
+Paciência,0,36,delegacia
+Padre Miguel,1,34,delegacia
+Paquetá,3,5,delegacia
+Parada de Lucas,1,38,delegacia
+Parque Anchieta,2,31,delegacia
+Parque Colúmbia,2,39,delegacia
+Pavuna,2,39,delegacia
+Pechincha,0,41,delegacia
+Pedra de Guaratiba,0,43,delegacia
+Penha,2,22,delegacia
+Penha Circular,2,"22, 38",delegacia
+Piedade,1,24,delegacia
+Pilares,1,24,delegacia
+Pitangueiras,0,37,delegacia
+Portuguesa,0,37,delegacia
+Praia da Bandeira,0,37,delegacia
+Praça Seca,1,28,delegacia
+Praça da Bandeira,1,18,delegacia
+Quintino Bocaiúva,2,29,delegacia
+Ramos,2,21,delegacia
+Realengo,1,33,delegacia
+Recreio dos Bandeirantes,0,42,delegacia
+Riachuelo,1,25,delegacia
+Ribeira,0,37,delegacia
+Ricardo de Albuquerque,2,31,delegacia
+Rio Comprido,2,6,delegacia
+Rocha,1,25,delegacia
+Rocha Miranda,2,40,delegacia
+Rocinha,0,11,delegacia
+Sampaio,1,25,delegacia
+Santa Cruz,0,36,delegacia
+Santa Teresa,0,7,delegacia
+Santo Cristo,3,4,delegacia
+Santíssimo,0,35,delegacia
+Saúde,3,4,delegacia
+Senador Camará,1,34,delegacia
+Senador Vasconcelos,0,35,delegacia
+Sepetiba,0,43,delegacia
+São Conrado,0,15,delegacia
+São Francisco Xavier,1,25,delegacia
+Tanque,1,"28, 41",delegacia
+Taquara,1,32,delegacia
+Tauá,0,37,delegacia
+Tijuca,1,"18, 19",delegacia
+Todos os Santos,1,"23, 26",delegacia
+Tomás Coelho,2,44,delegacia
+Turiaçú,2,29,delegacia
+Urca,0,10,delegacia
+Vargem Grande,0,42,delegacia
+Vargem Pequena,0,42,delegacia
+Vasco da Gama,1,17,delegacia
+Vaz Lobo,2,29,delegacia
+Vicente de Carvalho,2,27,delegacia
+Vidigal,0,15,delegacia
+Vigário Geral,1,38,delegacia
+Vila Isabel,0,20,delegacia
+Vila Kennedy,1,,vizinho mais próximo
+Vila Kosmos,2,27,delegacia
+Vila Militar,1,33,delegacia
+Vila Valqueire,1,28,delegacia
+Vila da Penha,2,27,delegacia
+Vista Alegre,2,27,delegacia
+Zumbi,0,37,delegacia
+Água Santa,1,"24, 26",delegacia
